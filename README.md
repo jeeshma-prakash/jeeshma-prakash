@@ -6,7 +6,7 @@
 
 <h2>About Me</h2>
 
-- 👨‍💻 I'm a `Frontent Deveoloper & Cyber Security Analyst` <b>@[Brin'IT](https://brinit.in).</b>
+- 👨‍💻 I'm a `Frontent Deveoloper & Cyber Security Analyst` <b>@[Prception](https://prception.in/).</b>
 
 <div align="center">
  
