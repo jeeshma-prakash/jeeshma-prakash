@@ -37,13 +37,13 @@
   <img src="https://streak-stats.demolab.com/?user=jeeshma-prakash&background=1B0B2E&border=FF4FD8&stroke=4A1F66&ring=FF4FD8&fire=C9A7FF&currStreakNum=F6EEFF&sideNums=F6EEFF&currStreakLabel=FF4FD8&sideLabels=C9A7FF&dates=B9A3D9&border_radius=20&date_format=M%20j%5B%2C%20Y%5D" alt="jeeshma-prakash streak" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeeshma-prakash&show_icons=true&count_private=true&include_all_commits=true&bg_color=1B0B2E&title_color=FF4FD8&icon_color=C9A7FF&text_color=F6EEFF&border_color=C9A7FF&border_radius=20&custom_title=%E2%9C%A6%20GitHub%20Stats" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeeshma-prakash&layout=compact&bg_color=1B0B2E&title_color=FF4FD8&text_color=F6EEFF&border_color=C9A7FF&border_radius=20&custom_title=%E2%9C%A6%20Most%20Used" alt="Top languages" />
 </p>
 
 <p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jeeshma-prakash&bg_color=1B0B2E&color=C9A7FF&title_color=FF4FD8&line=FF4FD8&point=F6EEFF&area=true&area_color=C9A7FF&hide_border=true&radius=20&custom_title=%E2%9C%A6%20contribution%20pulse" alt="Activity graph" />
-</p>
+</p> -->
 
 <p align="center"><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" /></p>
